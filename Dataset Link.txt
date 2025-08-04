@@ -1,0 +1,4 @@
+Dataset Link: https://www.kaggle.com/datasets/adarshrouniyar/air-pollution-image-dataset-from-india-and-nepal
+Reference:
+	For India: https://app.cpcbccr.com/AQI_India/ 
+	For Nepal: https://www.tomorrow.io/weather/NP/4/Biratnagar/079711/hourly/
